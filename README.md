@@ -1,32 +1,20 @@
-<!-- Use this to show of code if you are adding any to the read me.
-
-```csharp
-
-CODE HERE.
-
-```
-
-You can change "csharp" to other things depending on which code language you are adding. (json, xml, yaml, javascript, jsx and so on) 
-
-https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#syntax-highlighting
-
--->
-
-# ECHO-Group
+# GROUP.ECHO
 
 ## Assignment:
 
-## Groupmembers:
+We have been given an assignment to create a CMS for a 
 
-Abdullah      LÄNK
+## Group:
 
-Fredrik      https://github.com/5iqFreddie
+| Name | GitHub | LinkedIn |
+|------|---|--- |
+| Abdullah | [GitHub]() | [LinkedIn]() |
+| Fredrik | [GitHub](https://github.com/5iqFreddie) | [LinkedIn]() |
+| Shahad | [GitHub](https://github.com/ShahadAlkazzaz) | [LinkedIn]() |
+| Simon | [GitHub](https://github.com/SimonR-prog) | [LinkedIn](www.linkedin.com/in/simon-r-250a5232a) |
 
-Shahad      https://github.com/ShahadAlkazzaz
 
-Simon      https://github.com/SimonR-prog
 
-## Installation:
 
 
 
