@@ -2,7 +2,7 @@
 
 ## Assignment:
 
-We have been given an assignment to create a CMS for a 
+We have been given an assignment to create a CMS for a fictionary company. We have as a group decided to create a intranet CMS. 
 
 ## Group:
 
