@@ -2,21 +2,25 @@
 
 ## How to create a dashboard under Content:
 
-Create these folders. Capitalization matters on the App_Plugins folder.
+### Create these folders. 
+
+Capitalization matters on the App_Plugins folder.
 
 ```markdown
 C:\Nackademin\Umbraco\EchoIntra\App_Plugins\FeedbackDashboard
 ```
 
 
-Create files named:
+### Create files named:
 
 ```markdown
 feedback-dashboard.js
 umbraco-package.json
 ```
 
-And add the following code:
+### Add the following code:
+
+In feedback-dashboard.js.
 
 ```js
 import { html, css, LitElement } from "@umbraco-cms/backoffice/external/lit";
@@ -75,6 +79,8 @@ class FeedbackDashboard extends UmbElementMixin(LitElement) {
 
 customElements.define("feedback-dashboard", FeedbackDashboard);
 ```
+
+And in umbraco-package.json.
 
 ```json
 {
