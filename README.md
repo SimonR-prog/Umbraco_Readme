@@ -16,6 +16,7 @@ feedback-dashboard.js
 umbraco-package.json
 ```
 
+And add the following code:
 
 ```js
 import { html, css, LitElement } from "@umbraco-cms/backoffice/external/lit";
@@ -73,5 +74,32 @@ class FeedbackDashboard extends UmbElementMixin(LitElement) {
 }
 
 customElements.define("feedback-dashboard", FeedbackDashboard);
+```
 
+```json
+{
+  "$schema": "../../umbraco-package-schema.json",
+  "name": "Feedback Dashboard",
+  "version": "1.0.0",
+  "extensions": [
+    {
+      "type": "dashboard",
+      "alias": "feedback.dashboard",
+      "name": "Feedback Dashboard",
+      "element": "/App_Plugins/FeedbackDashboard/feedback-dashboard.js",
+      "elementName": "feedback-dashboard",
+      "weight": 20,
+      "meta": {
+        "label": "Feedback",
+        "pathname": "feedback"
+      },
+      "conditions": [
+        {
+          "alias": "Umb.Condition.SectionAlias",
+          "match": "Umb.Section.Content"
+        }
+      ]
+    }
+  ]
+}
 ```
