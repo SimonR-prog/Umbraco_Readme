@@ -4,13 +4,17 @@
 
 Create these folders. Capitalization matters on the App_Plugins folder.
 
-```bash
+```markdown
 C:\Nackademin\Umbraco\EchoIntra\App_Plugins\FeedbackDashboard
 ```
 
 
-Create a file named: 
+Create files named:
 
+```markdown
+feedback-dashboard.js
+umbraco-package.json
+```
 
 
 ```js
